@@ -269,4 +269,6 @@ Docker and containerization are foundational enablers of microservices architect
 
 ---
 
-[Docker- Lecture](https://github.com/Vickybarai/Devops/tree/main/Docker)
+Docker Lecture wise :
+
+[Docker-file](https://github.com/Vickybarai/Devops/blob/main/Docker%2FDocker_4_Dockerfile_%26_Easy_CURD.MD)
